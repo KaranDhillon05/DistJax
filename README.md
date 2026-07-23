@@ -41,6 +41,8 @@ python3 -m examples.data_parallelism
 python3 -m examples.tensor_parallelism
 ```
 
+> **Note:** These examples expect a multi-device JAX backend (multiple GPUs/TPUs or CPU devices).
+
 ## 📂 Library Structure
 
 The repository is organized to separate reusable logic from specific model implementations and training scripts. This clean separation of concerns makes the library easy to navigate and extend.
